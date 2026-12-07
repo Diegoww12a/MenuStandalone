@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshot.png" alt="MenuStandalone" width="700">
+  <img src="docs/screenshot.png" alt="MenuStandalone - aba Aim" width="700">
 </p>
 
 Interface de menu pronta para uso e para revenda. Desenho 100% por software, janela em
