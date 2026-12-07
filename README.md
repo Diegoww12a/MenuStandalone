@@ -6,6 +6,10 @@
   <img alt="MinGW" src="https://img.shields.io/badge/MinGW--w64-static%20build-8B1A1A?style=for-the-badge&logo=gnu&logoColor=white">
 </p>
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="MenuStandalone" width="700">
+</p>
+
 Interface de menu pronta para uso e para revenda. Desenho 100% por software, janela em
 camada com transparência real por pixel, tipografia rasterizada em 2x e reduzida.
 
@@ -21,6 +25,7 @@ buffer. Roda sozinho, sem jogo instalado.
 - [Interface](#interface)
 - [Recursos](#recursos)
 - [Teclas](#teclas)
+- [Baixar](#baixar)
 - [Como compilar](#como-compilar)
 - [Estrutura](#estrutura)
 - [Configuração](#configuração)
@@ -89,11 +94,28 @@ status, sidebar com abas, scrollbar própria e scroll capturado só com o menu a
 
 Todas as teclas de abrir, fechar e pânico são rebindáveis em **Config**.
 
+## Baixar
+
+O binário já compilado está versionado na raiz do repo:
+
+```text
+MenuStandalone.exe      ~3,2 MB, estático, sem DLL de runtime
+```
+
+Baixa o exe e a pasta `assets/` para o mesmo diretório, e roda. Nada mais.
+
 ## Como compilar
 
-Requer MinGW-w64 x64 (recomendado: MSYS2, pacote `mingw-w64-ucrt-x86_64-gcc`).
-O `build.bat` assume `C:\msys64\ucrt64\bin` — se o teu g++ estiver em outro lugar,
-edita a linha `set PATH=`.
+Guia completo, com Visual Studio e MinGW passo a passo: **[BUILD.md](BUILD.md)**
+
+Resumo com CMake (gera para VS ou MinGW):
+
+```bash
+cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+cmake --build build --config Release
+```
+
+Resumo com MinGW direto:
 
 ```bat
 build.bat

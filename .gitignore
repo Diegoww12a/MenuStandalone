@@ -1,6 +1,12 @@
+# binarios de terceiros e saida de build
 *.obj
 *.o
 *.pdb
 *.ilk
-*.exe
+*.exp
+*.lib
 build/
+build-*/
+
+# o binario entregue fica versionado de proposito:
+# MenuStandalone.exe
